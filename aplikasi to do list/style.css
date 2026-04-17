@@ -1,39 +1,98 @@
 body {
     font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    background-color: white;
     padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
 }
 
 h1 {
     text-align: center;
+    color: #4CAF50;
 }
 
-form {
-    text-align: center;
+.form {
     margin-bottom: 20px;
 }
 
-input, button {
+input {
+    width: 100%;
     padding: 10px;
-    margin: 5px;
-    width: 200px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
 }
 
 button {
-    background-color: green;
-    color: white;
-}
-
-table {
     width: 100%;
-    margin-top: 20px;
-    border-collapse: collapse;
-    text-align: center;
-}
-
-table, th, td {
-    border: 1px solid black;
-}
-
-th, td {
     padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.todo-list {
+    margin-top: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+li.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+button.remove {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+button.remove:hover {
+    background-color: darkred;
+}
+
+button.complete {
+    background-color: #4CAF50;
+    color: white;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+button.complete:hover {
+    background-color: #45a049;
 }

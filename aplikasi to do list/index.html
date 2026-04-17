@@ -3,28 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To-Do List</title>
+    <title>Aplikasi To-Do List</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Daftar Tugas</h1>
+    <div class="container">
+        <h1>Daftar Tugas Saya</h1>
 
-    <form id="form">
-        <input type="text" id="task" placeholder="Tugas" required>
-        <button type="submit">Tambah</button>
-    </form>
+        <div class="form">
+            <h2>Tambah Tugas Baru</h2>
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="Tugas yang perlu dilakukan" required>
+                <button type="submit">Tambah Tugas</button>
+            </form>
+        </div>
 
-    <table id="task-table">
-        <thead>
-            <tr>
-                <th>Tugas</th>
-                <th>Aksi</th>
-            </tr>
-        </thead>
-        <tbody>
-            <!-- Data tugas akan ditambahkan di sini -->
-        </tbody>
-    </table>
+        <div class="todo-list">
+            <h2>Daftar Tugas</h2>
+            <ul id="todo-list">
+                <!-- Daftar tugas akan muncul di sini -->
+            </ul>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
